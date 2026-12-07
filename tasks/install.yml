@@ -17,7 +17,7 @@
     - "{{ ansible_facts['distribution'] }}.yml"
     - "{{ ansible_facts['os_family'] }}-{{ ansible_facts['os_family_code_name'] }}.yml"
     - "{{ ansible_facts['os_family'] }}-{{ ansible_facts['pkg_mgr'] }}.yml"
-    - "{{ ansible_os_family }}.yml"
+    - "{{ ansible_facts['os_family'] }}.yml"
     - "defaults.yml"
   loop_control:
     loop_var: _os_vars
